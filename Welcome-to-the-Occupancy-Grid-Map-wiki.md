@@ -1,5 +1,3 @@
-# Welcome to the Occupancy Grid Map wiki
-
 The "occupancy_grid_map" project with its branch "master", is a ROS node to generate occupancy grid map from scratch without using existing ROS packages.
 
 --- < Model diagram > --- 
